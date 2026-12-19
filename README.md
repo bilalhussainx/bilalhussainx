@@ -1,19 +1,25 @@
-# Hi, I'm Bilal 👋
+# Hi, I'm Bilal
 
-Full-stack + AI engineer in Toronto (Harvard CS '22). I build production LLM systems: multi-agent orchestration, RAG pipelines with evals in CI, and voice agents that answer real phone calls and book real appointments. Founder of KairosLearn, an AI-powered learning platform serving 120+ students across 40+ languages.
+Full-stack and AI engineer in Toronto (Harvard CS '22). I build LLM products: agent workflows, MCP servers, voice agents, and the web apps around them. Founder of [KairosLearn](https://kairoslearn.com).
 
-## What I build
+**Available for contract and part-time work:** [bilalhussain.dev](https://bilalhussain.dev) | [Upwork](https://www.upwork.com/freelancers/~014bd51899f5fff4db)
 
-**Agents & orchestration** → devswarm: a parallel AI agent swarm that analyzes a codebase, plans changes, writes code in parallel, cross-reviews, and opens pull requests from a real-time mission-control dashboard.
+## Selected work
 
-**LLM tooling** → mcpforge: three production MCP servers (ATS resume optimizer, portfolio server, GitHub intelligence) plus a Next.js demo app with a live protocol inspector.
-
-**Applied AI products** → ai-caller: voice-agent scheduling SaaS on Claude + Twilio + Google Calendar. essaymentor-ai: multi-agent essay coaching with fine-tuned models.
+| Project | What it is | Built with |
+|---|---|---|
+| [KairosLearn](https://github.com/bilalhussainx/grokking) ([live](https://kairoslearn.com)) | AI admissions counselor with text and voice coaching in 18 languages | Next.js, Supabase, Claude, Deepgram, Stripe |
+| [DevSwarm](https://github.com/bilalhussainx/devswarm) | Parallel coding agents that plan, write, review and open pull requests, with a live dashboard | Python, LangGraph, FastAPI, Next.js |
+| [MCPForge](https://github.com/bilalhussainx/mcpforge) | Three MCP servers and a demo app with a protocol inspector, tested in CI | TypeScript, MCP SDK, Next.js |
+| [ClipRadar](https://github.com/bilalhussainx/clipradar) ([live](https://bilalhussainx.github.io/clipradar/)) | Ranks paid clipping campaigns, refreshed by a scheduled pipeline | Python, GitHub Actions, GitHub Pages |
+| [OutreachOS](https://github.com/bilalhussainx/outreachos) | Outreach sequencing app with hard send limits and an MCP endpoint | Next.js, Supabase, Inngest, Stripe |
+| [AI Appointment Scheduler](https://github.com/bilalhussainx/ai-caller) | Phone agent that books appointments into Google Calendar | Node.js, Twilio, Claude |
+| [EssayMentor AI](https://github.com/bilalhussainx/essaymentor-ai) | Seven-step essay drafting workflow with retrieval | Django, React, LangGraph, ChromaDB |
 
 ## Stack
 
-Python · TypeScript · FastAPI · Next.js · Postgres · LangGraph · Docker · Playwright · RAG + rerank + embeddings · eval harnesses in CI
+Python, TypeScript, Next.js, React, FastAPI, Django, Node.js, PostgreSQL, LangGraph, Docker
 
-## Reach me
+## Contact
 
-Portfolio: https://www.bilalhussain.dev — LinkedIn: https://www.linkedin.com/in/bilal-hussain-921a04126 — Email: bilalhussain.v1@gmail.com
+[bilalhussain.dev](https://bilalhussain.dev) | [Upwork](https://www.upwork.com/freelancers/~014bd51899f5fff4db) | [LinkedIn](https://www.linkedin.com/in/bilal-hussain-921a04126) | bilalhussain.v1@gmail.com
